@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2gyende connects passengers with trusted Tuk-Tuk riders for convenient trips around Uganda.">
+  <meta name="theme-color" content="#ffc928">
+  <title>2gyende | Let's Get Moving</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/2gyende.css" rel="stylesheet">
+</head>
+<body>
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg container">
+    <a class="navbar-brand brand" href="#home" aria-label="2gyende home">
+      <img src="img/2gyende-logo.png" alt="2gyende — Let’s Get Moving" class="site-logo">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="fa fa-bars"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <div class="navbar-nav ms-auto align-items-lg-center">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#how-it-works">How it works</a>
+        <a class="nav-link" href="#fares">Fares</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="btn btn-yellow nav-cta" href="account.html">Log in/Register <i class="fa-solid fa-arrow-right ms-2"></i></a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse-dot"></span> ORDER FOR A RIDE NOW. </div>
+      <h1>Let’s get<br><span>moving.</span></h1>
+      <p class="hero-lead">2gyende connects you with nearby Tuk-Tuk riders for simple, convenient trips and Cargo Transite.</p>
+      <div class="hero-actions">
+        <a class="btn btn-yellow btn-lg" href="#book">Book a Tuk-Tuk <i class="fa-solid fa-arrow-right ms-2"></i></a>
+      </div>
+      <div class="hero-proof"><div class="proof-avatars"><span><i class="fa-solid fa-user"></i></span><span><i class="fa-solid fa-user"></i></span><span><i class="fa-solid fa-user"></i></span></div><div><strong>Built for safe & easy transport</strong><small>Connecting passengers & their cargo to riders. The reverse is true.</small></div></div>
+    </div>
+    <div class="hero-art" aria-label="Illustration of a Tuk-Tuk">
+      <div class="route-label label-top"><i class="fa-solid fa-location-dot"></i><span><b>Pickup</b><small>Where the journey starts</small></span></div>
+      <img src="img/tuktuk-hero.jpg"
+            alt="2gyende Tuk-Tuk"
+            class="hero-tuktuk">
+      <div class="route-label label-bottom"><i class="fa-solid fa-flag-checkered"></i><span><b>Drop-off</b><small>Easily get there safely</small></span></div>
+      <div class="floating-tag"><i class="fa-solid fa-bolt"></i> Quick local rides</div>
+    </div>
+  </div>
+  <div class="hero-bottom"><div class="container d-flex justify-content-between flex-wrap gap-2"><span><i class="fa-solid fa-shield-halved me-2"></i>Local connections</span><span><i class="fa-solid fa-route me-2"></i>Simple fare estimates</span><span><i class="fa-solid fa-handshake me-2"></i>For riders, passengers & their cargo</span></div></div>
+</section>
+
+<section class="booking-wrap" id="book">
+ <div class="container">
+  <div class="booking-card">
+   <div class="booking-intro"><span class="section-kicker">LET'S GO</span><h2>Where are you heading?</h2><p>Enter your trip details to get an estimated fare.</p></div>
+   <form id="fareForm" class="booking-form">
+    <div class="field"><label for="pickup">Pickup location</label><div class="input-icon"><i class="fa-solid fa-circle-dot"></i><input id="pickup" type="text" placeholder="e.g. Mbarara town" required></div></div>
+    <div class="field"><label for="destination">Destination</label><div class="input-icon"><i class="fa-solid fa-location-dot"></i><input id="destination" type="text" placeholder="Where are you going?" required></div></div>
+    <div class="field distance-field"><label for="distance">Estimated distance (km)</label><div class="input-icon"><i class="fa-solid fa-road"></i><input id="distance" type="number" min="0.1" step="0.1" placeholder="e.g. 4.5" required></div></div>
+    <button class="btn btn-blue estimate-btn" type="submit">Estimate fare <i class="fa-solid fa-arrow-right ms-2"></i></button>
+   </form>
+   <div class="fare-result" id="fareResult" aria-live="polite" hidden><div><small>YOUR ESTIMATED FARE</small><strong id="fareAmount">UGX 0</strong><span id="fareBreakdown"></span></div><a id="rideRequestLink" class="btn btn-green" href="#contact">Continue <i class="fa-solid fa-arrow-right ms-2"></i></a></div>
+   <p class="fine-print"><i class="fa-solid fa-circle-info me-1"></i> Estimate only. Final fare may be confirmed with your Tuk-Tuk rider.</p>
+  </div>
+ </div>
+</section>
+
+<section class="section-pad" id="how-it-works">
+ <div class="container">
+  <div class="section-heading text-center">
+    <span class="section-kicker">TRUSTED . SAFE . COMFORTABLE</span>
+    <h2>Simple rides. <span>Clear connections.</span></h2>
+    <p>Whether you need a ride for yourself or you want to transit your cargo, getting started is easy.</p>
+  </div>
+  <div class="row g-4 steps-row">
+   <div class="col-md-4"><article class="step-card"><div class="step-icon"><i class="fa-solid fa-map-location-dot"></i></div><span class="step-no">01</span><h3>Set your journey</h3><p>Tell us where you are/where your cargo is and the drop-off. Get an upfront fare estimate based on distance.</p></article></div>
+   <div class="col-md-4"><article class="step-card featured"><div class="step-icon"><i class="fa-solid fa-motorcycle"></i></div><span class="step-no">02</span><h3 class="connect-heading">Connect with a rider</h3><p>Find a Tuk-Tuk rider for your trip and confirm the pickup details directly.</p></article></div>
+   <div class="col-md-4"><article class="step-card"><div class="step-icon"><i class="fa-solid fa-flag-checkered"></i></div><span class="step-no">03</span><h3>Enjoy the ride</h3><p>Meet your rider, agree on the trip and get moving around your community.</p></article></div>
+  </div>
+ </div>
+</section>
+
+<section class="fare-section section-pad" id="fares">
+ <div class="container fare-grid">
+  <div><span class="section-kicker">STRAIGHTFORWARD PRICING</span><h2>Know your fare<br><span>before the journey beggins.</span></h2><p>Our starting fare structure is designed to make local trips easier to estimate.</p><a href="#book" class="btn btn-yellow">Calculate my fare <i class="fa-solid fa-arrow-right ms-2"></i></a></div>
+  <div class="fare-panel">
+   <div class="fare-line"><div><small>BASE FARE</small><strong>UGX 2,000</strong></div><i class="fa-solid fa-flag"></i></div>
+   <div class="fare-line"><div><small>PER KILOMETRE</small><strong>UGX 1,000</strong></div><i class="fa-solid fa-road"></i></div>
+   <div class="fare-line"><div><small>MINIMUM FARE</small><strong>UGX 3,000</strong></div><i class="fa-solid fa-coins"></i></div>
+   <div class="fare-note">Estimated fare = the higher of UGX 3,000 or (UGX 2,000 + UGX 1,000 × distance in km).</div>
+  </div>
+ </div>
+</section>
+
+<section class="rider-section section-pad" id="riders">
+ <div class="container rider-grid">
+  <div class="rider-visual"><div class="rider-circle"><i class="fa-solid fa-taxi"></i></div><div class="rider-sticker"><i class="fa-solid fa-star"></i> Your hustle, moving forward</div></div>
+  <div class="rider-copy"><span class="section-kicker">FOR TUK-TUK RIDERS</span><h2>More connections.<br><span>More opportunities.</span></h2><p>Join the 2gyende community and make it easier for passengers to discover your Tuk-Tuk service.</p>
+   <ul class="check-list"><li><i class="fa-solid fa-circle-check"></i> Connect with people looking for local rides</li><li><i class="fa-solid fa-circle-check"></i> Receive trip enquiries and agree on details</li><li><i class="fa-solid fa-circle-check"></i> Be part of a growing local transport network</li></ul>
+   <a class="btn btn-blue btn-lg" href="#contact">Register as a rider <i class="fa-solid fa-arrow-right ms-2"></i></a>
+  </div>
+ </div>
+</section>
+
+<section class="passenger-cta section-pad">
+ <div class="container cta-inner"><div><span class="section-kicker">YOUR NEXT RIDE IS CLOSER</span><h2 class="ready-heading">Ready when<br>you are.</h2><p>Make your next local trip a 2gyende trip.</p></div><a href="#book" class="btn btn-yellow btn-lg">Find a Tuk-Tuk <i class="fa-solid fa-arrow-right ms-2"></i></a></div>
+</section>
+
+<section class="contact-section section-pad" id="contact">
+ <div class="container contact-grid">
+  <div><span class="section-kicker">GET IN TOUCH</span><h2>Let's make<br><span>things move.</span></h2><p>Want to join as a rider, ask a question or partner with 2gyende? Send us a message.</p><div class="contact-detail"><i class="fa-solid fa-envelope"></i><span><small>EMAIL</small><b>hello@2gyende.com</b></span></div><div class="contact-detail"><i class="fa-solid fa-location-dot"></i><span><small>STARTING LOCAL</small><b>Uganda</b></span></div></div>
+  <form class="contact-form" id="contactForm"><h3>Send us a message</h3><div class="row g-3"><div class="col-sm-6"><label for="name">Your name</label><input id="name" class="form-control" required placeholder="Your name"></div><div class="col-sm-6"><label for="role">I am a...</label><select id="role" class="form-select"><option>Passenger</option><option>Tuk-Tuk rider</option><option>Business partner</option></select></div><div class="col-12"><label for="email">Email or phone</label><input id="email" class="form-control" required placeholder="How can we reach you?"></div><div class="col-12"><label for="message">Message</label><textarea id="message" class="form-control" rows="4" required placeholder="Tell us how we can help"></textarea></div><div class="col-12"><button class="btn btn-yellow w-100" type="submit">Prepare message <i class="fa-solid fa-paper-plane ms-2"></i></button></div></div><p class="form-note" id="contactFeedback" aria-live="polite">This demo prepares a message on your device; connect a backend to receive submissions online.</p></form>
+ </div>
+</section>
+</main>
+
+<footer class="site-footer sticky-top"><div class="container footer-inner">
+  <nav class="navbar navbar-expand-lg container"></nav>
+    <a class="navbar-brand brand" href="#home" aria-label="2gyende home">
+      <img src="img/2gyende - Let's Get Moving.png" alt="2gyende — Let’s Get Moving" class="site-logo">
+    </a><span class="brand-dot">.</span></a><p>Connecting Tuk-Tuk riders and passengers, one journey at a time.</p><span>© <span id="year"></span> 2gyende. All rights reserved.</span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/2gyende.js"></script>
+</body>
+</html>

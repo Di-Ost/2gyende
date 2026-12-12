@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in or Register | 2gyende</title>
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="css/2gyende.css" rel="stylesheet"><link href="css/account.css" rel="stylesheet">
+<style>
+.portal-choice{max-width:900px;margin:55px auto;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.portal-card{background:#fff;color:#102b50;border-radius:22px;padding:38px 30px;text-align:center;text-decoration:none;box-shadow:0 20px 55px #0003;transition:.2s}
+.portal-card:hover{transform:translateY(-5px);color:#102b50}
+.portal-card .symbol{width:82px;height:82px;border-radius:22px;background:#ffc928;color:#102b50;display:grid;place-items:center;font-size:34px;margin:0 auto 22px}
+.portal-card h2{font-weight:900}.portal-card p{color:#718096;line-height:1.7}
+.portal-card span{display:inline-block;background:#168653;color:white;padding:12px 22px;border-radius:10px;font-weight:800;margin-top:10px}
+.choice-heading{text-align:center;color:#fff;max-width:650px;margin:45px auto 0}
+.choice-heading h1{font-weight:900;font-size:clamp(34px,5vw,52px)}
+.choice-heading p{color:#d1dbea}
+@media(max-width:650px){.portal-choice{grid-template-columns:1fr;margin:30px auto}.portal-card{padding:30px 22px}}
+</style></head>
+<body class="account-page">
+<header class="account-top"><a href="index.html"><img src="img/2gyende - Let's Get Moving.png" alt="2gyende logo"></a><a href="index.html"><i class="fa fa-arrow-left me-2"></i>Back to home</a></header>
+<section class="choice-heading"><h1>Welcome to 2gyende</h1><p>Choose how you want to use 2gyende.</p></section>
+<main class="portal-choice">
+<a class="portal-card" href="rider-account.html"><div class="symbol"><i class="fa-solid fa-motorcycle"></i></div><h2>Riders</h2><p>Log in to your rider account or register to start receiving ride requests.</p><span>Rider Log in / Register <i class="fa fa-arrow-right ms-1"></i></span></a>
+<a class="portal-card" href="client-account.html"><div class="symbol"><i class="fa-solid fa-user"></i></div><h2>Clients</h2><p>Log in to your client account or register to start booking Tuk-Tuk rides.</p><span>Client Log in / Register <i class="fa fa-arrow-right ms-1"></i></span></a>
+</main></body></html>
